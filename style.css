@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 h3{
+<<<<<<< HEAD
     background-color: orange;
     color: green;
+=======
+    color: green;
+    background-color: orange;
+>>>>>>> 8e90bdd6e891f09e85bd96085f3f9b40371b70d3
 }
